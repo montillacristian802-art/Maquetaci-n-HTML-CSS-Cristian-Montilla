@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.top-bar{
+    background: #2f4357;
+    height: 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+}
+
+.logo span{
+    color: white;
+    font-size: 24px;
+}
+
+.menu{
+    display: flex;
+    gap: 25px;
+}
+
+.menu a{
+    color: #dbe6f1;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.menu a:hover{
+    color: white;
+}
+
+
+.bottom-bar{
+    background: #f1f1f1;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 20px;
+    border: 1px solid #dcdcdc;
+}
+
+.bottom-bar input{
+    width: 190px;
+    height: 34px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    padding-left: 10px;
+    outline: none;
+}
+
+.bottom-bar input{
+    color: #999;
+}
+
+.bottom-bar button{
+    height: 34px;
+    border: none;
+    padding: 0 18px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+.btn-login{
+    background: #d9d9d9;
+    color: #333;
+}
+
+
+.btn-signup{
+    background: #3ea0e6;
+    color: white;
+}
+
+.btn-signup:hover{
+    background: #2f8bd0;
+}
